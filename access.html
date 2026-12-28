@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Access | Melissa</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="skin.js"></script>
+</head>
+<body>
+<label class="switch"><span class="l">Strictly business</span> <input type="checkbox" id="skin" role="switch"><span></span> <span class="r">90s arcade</span></label>
+<p><a href="index.html">Back to home</a></p>
+<h1>Access</h1>
+<p class="note">Practice example drafted with AI. I will note here what I ran, tested and changed.</p>
+<h2>Find orders with no matching customer</h2>
+<pre><code>SELECT Orders.OrderID, Orders.CustomerID
+FROM Orders LEFT JOIN Customers
+  ON Orders.CustomerID = Customers.CustomerID
+WHERE Customers.CustomerID IS NULL;</code></pre>
+<p>Lists orders that point to a customer who is not in the customer table.</p>
+</body>
+</html>

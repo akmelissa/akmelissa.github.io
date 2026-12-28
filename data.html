@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data &amp; Logic Verification | Melissa</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="skin.js"></script>
+</head>
+<body class="confetti">
+<label class="switch"><span class="l">Strictly business</span> <input type="checkbox" id="skin" role="switch"><span></span> <span class="r">90s arcade</span></label>
+<p><a href="index.html">Back to home</a></p>
+<h1>Data &amp; Logic Verification</h1>
+<p class="note">Practice example drafted with AI. I will note here what I ran, tested and changed.</p>
+<h2>Find duplicate part numbers (SQL Server)</h2>
+<pre><code>SELECT UPPER(TRIM(PartNum)) AS CleanPartNum,
+       COUNT(*) AS Copies
+FROM dbo.Parts
+GROUP BY UPPER(TRIM(PartNum))
+HAVING COUNT(*) &gt; 1;</code></pre>
+<p>Catches entries that differ only by capital letters or extra spaces.</p>
+</body>
+</html>

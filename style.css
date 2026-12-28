@@ -1,0 +1,92 @@
+body{font-family:system-ui,sans-serif;max-width:780px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1f2328;background:#fff}
+h1,h2{border-bottom:1px solid #d0d7de;padding-bottom:6px}
+.card{display:block;border:1px solid #d0d7de;border-radius:6px;padding:16px;margin-bottom:16px;color:inherit;text-decoration:none}
+a.card:hover,a.card:focus-visible{border-color:#0969da}
+.tag{display:inline-block;background:#eff1f3;padding:2px 8px;border-radius:12px;font-size:.85em;margin-right:6px}
+pre{overflow-x:auto;background:#f6f8fa;color:#1f2328;padding:12px;border-radius:6px}
+.note{border-left:4px solid #bf8700;padding-left:10px}
+.switch{display:flex;justify-content:flex-end;align-items:center;gap:8px;cursor:pointer}
+.switch input{position:absolute;opacity:0}
+.switch span{width:44px;height:24px;border-radius:12px;background:#8c959f;position:relative}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff}
+.switch input:checked+span{background:#ff2e97}
+.switch input:checked+span::after{left:23px}
+.switch input:focus-visible+span{outline:3px solid #0969da}
+
+.arcade body{font-family:Fredoka,system-ui,sans-serif;color:#fff;background:#1b0b4b linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/100% 4px}
+.arcade h1,.arcade h2{font-family:"Press Start 2P",monospace;line-height:1.6;border-color:#00e5ff;color:#ffe600;text-shadow:3px 3px #ff2e97}
+.arcade h1{font-size:1.35rem}.arcade h2{font-size:1rem}
+.arcade a{color:#00e5ff}
+.arcade .card{color:#fff}
+.arcade .cart{background:repeating-linear-gradient(90deg,#4b4b57 0 8px,#33333d 8px 16px);border:0;border-radius:14px 14px 4px 4px;padding:30px 20px 20px;box-shadow:0 8px #0008}
+.arcade .cart h3{font-family:"Press Start 2P",monospace;font-size:.8rem;line-height:1.7;margin:0 0 10px;padding:14px;border-radius:6px;background:linear-gradient(120deg,#ff2e97,#6a35ff)}
+.arcade .cart p{background:#1b1b22;padding:8px 12px;border-radius:6px}
+.arcade .candy{background:#ffd1ec;color:#3b0a3f;border:10px solid #fff;outline:3px dashed #ff2e97;border-radius:18px;margin:24px 3px;transform:rotate(-1deg)}
+.arcade .candy h3{font-size:1.6rem;margin:0 0 8px;color:#c4006a}
+.arcade .tag{background:#00e5ff;color:#10042e;font-weight:600}
+.arcade a.card:hover,.arcade a.card:focus-visible{outline:4px solid #ffe600;translate:0 -3px}
+
+.gear{display:none}
+.arcade .gear{display:flex;justify-content:space-around;margin:20px 0}
+.gear svg{width:28%;max-width:130px}
+.arcade body::before{content:"";display:block;height:10px;background:linear-gradient(90deg,#ff2e97,#ff8a00,#ffe600,#39ff6a,#00e5ff,#6a35ff)}
+.arcade .cart:nth-of-type(2) h3{background:linear-gradient(120deg,#ff8a00,#e5007a)}
+.arcade .cart:nth-of-type(3) h3{background:linear-gradient(120deg,#007f8f,#1f8a3b)}
+
+.switch .l{text-shadow:0 0 4px #ffd500,0 0 8px #ffd500,0 0 14px #ffd500}
+.switch .r{color:#57606a}
+.arcade .switch .l{text-shadow:none}
+.arcade .switch .r{color:#fff;text-shadow:0 0 4px #ff2e97,0 0 10px #ff2e97,0 0 18px #ff2e97}
+.switch span.l,.switch span.r{width:auto;height:auto;background:none;border-radius:0}
+.switch span.l::after,.switch span.r::after{content:none}
+.switch input:checked+span+.r{left:auto}
+
+html.arcade:has(.confetti){background:#00b8c4 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cpath d='M10 30l10-14 10 14 10-14' fill='none' stroke='%23ffe600' stroke-width='6'/%3E%3Cpath d='M70 85q10-14 20 0t20 0' fill='none' stroke='%236a1fd0' stroke-width='6'/%3E%3Cpath d='M80 40l14-26 14 26z' fill='%23ff2e97'/%3E%3Ccircle cx='30' cy='90' r='9' fill='%23fff'/%3E%3C/svg%3E")}
+.arcade body.confetti,.arcade body.pixel{padding:20px;margin-top:20px;margin-bottom:20px;border-radius:12px}
+.arcade body.confetti{background:#fff;color:#1b0b4b}
+.arcade body.confetti h1,.arcade body.confetti h2{color:#6a1fd0;border-color:#00b8c4;text-shadow:2px 2px #ffe600}
+.arcade body.confetti a{color:#6a1fd0}
+html.arcade:has(.sunset){background:#12042e}
+.arcade body.sunset{background:radial-gradient(circle at 50% 190px,#ff8a00 0 110px,transparent 111px),linear-gradient(#1b0b4b,#4b1266 340px,#12042e 341px);background-repeat:no-repeat;min-height:100vh}
+.arcade body.sunset h1,.arcade body.sunset h2{background:#12042ee6;padding:10px;border-color:#ff2e97}
+.arcade body.sunset p,.arcade body.sunset pre{border:2px solid #ff2e97;border-radius:6px}
+.arcade body.sunset p{background:#12042e;padding:8px}
+html.arcade:has(.pixel){background:#306230}
+.arcade body.pixel{background:#9bbc0f;color:#0f380f;border:10px solid #0f380f;font-family:monospace;font-size:1.1rem}
+.arcade body.pixel h1,.arcade body.pixel h2{color:#0f380f;border-color:#0f380f;text-shadow:none}
+.arcade body.pixel a{color:#0f380f}
+.arcade body.pixel .note{border-color:#0f380f}
+.arcade body.confetti .switch .r,.arcade body.pixel .switch .r{color:#8a0049}
+
+.arc{display:none}
+html.arcade:has(.menu){background:#ffc2e2}
+.arcade .arc{display:block}
+.arcade body.menu{background:#2a0a2e;border:14px solid #e0218a;border-radius:30px 30px 14px 14px;margin:20px auto;padding:14px;max-width:640px;box-shadow:0 0 0 6px #fff,0 12px 0 6px #a80f63}
+.arcade body.menu::before{display:none}
+.arcade .marquee{font:clamp(2.4rem,11vw,4.6rem)/1.2 Modak,Fredoka,cursive;text-align:center;color:#fff;background:#ff4fb0;border-radius:18px;text-shadow:3px 3px #a80f63,6px 6px #7ff0e6}
+.arcade .score{font:clamp(.8rem,3.5vw,1.1rem) "Press Start 2P",monospace;width:fit-content;margin:14px auto;padding:10px 16px;border-radius:30px;background:#fff;color:#a80f63;border:4px solid #7ff0e6}
+.arcade .arc.sweets,.arcade .arc.deck{display:flex;justify-content:space-around;align-items:center}
+.sweets svg{width:26%;max-width:120px}
+.arcade body.menu h1{font-size:.8rem;text-align:center;color:#ffc2e2;text-shadow:none;border:0}
+.arcade body.menu h2{text-align:center;color:#7ff0e6;border:0;text-shadow:3px 3px #e0218a}
+.arcade body.menu>p{text-align:center}
+.arcade body.menu a.card{background:none;border:0;outline:0;box-shadow:none;transform:none;padding:4px 0;margin:4px 0;border-radius:8px}
+.arcade body.menu a.card p,.arcade body.menu a.card .tag{display:none}
+.arcade body.menu a.card h3{font:.75rem/1.7 "Press Start 2P",monospace;color:#fff;background:none;margin:0;padding:8px 8px 8px 34px;position:relative}
+.arcade body.menu a.card:hover,.arcade body.menu a.card:focus-visible{background:#e0218a}
+.arcade body.menu a.card:hover h3::before,.arcade body.menu a.card:focus-visible h3::before{content:"▶";position:absolute;left:10px;color:#fff1a8;animation:blink .8s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){.arcade body.menu a.card h3::before{animation:none}}
+.arcade .arc.deck{background:#ff4fb0;border-radius:14px;padding:18px 10px;margin-top:20px}
+.deck i{width:28px;height:28px;border-radius:50%;background:#7ff0e6;box-shadow:0 5px #a80f63}
+.deck i:nth-child(3){background:#fff1a8}.deck i:nth-child(4){background:#c9a7ff}.deck i:nth-child(5){background:#fff}
+.deck .stick{background:radial-gradient(circle at 35% 30%,#fff,#e0218a 45%);width:36px;height:36px;box-shadow:0 12px 0 -10px #fff,0 18px 0 -6px #2a0a2e}
+
+html.arcade:has(.menu){background:#ffd3ea url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20200%20200%27%20width%3D%27200%27%20height%3D%27200%27%3E%3Cpath%20transform%3D%27translate%2830%2030%29%27%20d%3D%27M0-14l4%209%2010%201-8%207%203%2011-9-6-9%206%203-11-8-7%2010-1z%27%20fill%3D%27%23fff1a8%27/%3E%3Cpath%20transform%3D%27translate%28150%2035%29%27%20d%3D%27M0%2012C-22-2-10-18%200-6url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2046%2046%27%20width%3D%2746%27%20height%3D%2746%27%3E%3Cpath%20d%3D%27M10%2023L0%2013v20zM36%2023l10-10v20z%27%20fill%3D%27%237ff0e6%27/%3E%3Ccircle%20cx%3D%2723%27%20cy%3D%2722%27%20r%3D%2715%27%20fill%3D%27%23ff9ed2%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272%27/%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Ccircle%20cx%3D%2728%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Cpath%20d%3D%27M19%2025q4%205%208%200%27%20fill%3D%27none%27%20stroke%3D%27%232a0a2e%27%20stroke-width%3D%272%27/%3E%3C/svg%3E")0-18%2022-2%200%2012z%27%20fill%3D%27%23ff8cc6%27/%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2725%27%20r%3D%277%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2725%27%20r%3D%273%27%20fill%3D%27%23c9a7ff%27/%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%27100%27%20r%3D%277%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%2730%27%20cy%3D%27100%27%20r%3D%273%27%20fill%3D%27%235fd9cc%27/%3E%3Ccircle%20cx%3D%27175%27%20cy%3D%27115%27%20r%3D%277%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%27175%27%20cy%3D%27115%27%20r%3D%273%27%20fill%3D%27%23ff8cc6%27/%3E%3Cpath%20transform%3D%27translate%28105%20160%29%27%20d%3D%27M0-14l4%209%2010%201-8%207%203%2011-9-6-9%206%203-11-8-7%2010-1z%27%20fill%3D%27%23fff1a8%27/%3E%3Cpath%20transform%3D%27translate%2840%20165%29%27%20d%3D%27M0%2012C-22-2-10-18%200-6url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2046%2046%27%20width%3D%2746%27%20height%3D%2746%27%3E%3Cpath%20d%3D%27M10%2023L0%2013v20zM36%2023l10-10v20z%27%20fill%3D%27%237ff0e6%27/%3E%3Ccircle%20cx%3D%2723%27%20cy%3D%2722%27%20r%3D%2715%27%20fill%3D%27%23ff9ed2%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272%27/%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Ccircle%20cx%3D%2728%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Cpath%20d%3D%27M19%2025q4%205%208%200%27%20fill%3D%27none%27%20stroke%3D%27%232a0a2e%27%20stroke-width%3D%272%27/%3E%3C/svg%3E")0-18%2022-2%200%2012z%27%20fill%3D%27%23ff8cc6%27/%3E%3Cpath%20d%3D%27M100%2092v30%27%20stroke%3D%27%23fff%27%20stroke-width%3D%274%27/%3E%3Ccircle%20cx%3D%27100%27%20cy%3D%2782%27%20r%3D%2716%27%20fill%3D%27%23c9a7ff%27/%3E%3Cpath%20d%3D%27M100%2082a4%204%200%20014%204%208%208%200%2001-12-4%2011%2011%200%200118-5%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%273%27/%3E%3Cellipse%20cx%3D%27165%27%20cy%3D%27183%27%20rx%3D%2720%27%20ry%3D%278%27%20fill%3D%27%238fe8dc%27/%3E%3Cpath%20d%3D%27M165%20180v-22%27%20stroke%3D%27%23fff%27%20stroke-width%3D%274%27/%3E%3Ccircle%20cx%3D%27165%27%20cy%3D%27154%27%20r%3D%279%27%20fill%3D%27%23ff8cc6%27/%3E%3Ccircle%20cx%3D%2795%27%20cy%3D%27192%27%20r%3D%277%27%20fill%3D%27%23fff%27/%3E%3Ccircle%20cx%3D%2795%27%20cy%3D%27192%27%20r%3D%273%27%20fill%3D%27%23ffd54a%27/%3E%3C/svg%3E")}
+.arcade body.menu a.card{display:flex;align-items:center;gap:8px}
+.arcade body.menu a.card::before{content:"";flex:none;width:46px;height:46px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2046%2046%27%20width%3D%2746%27%20height%3D%2746%27%3E%3Cpath%20d%3D%27M10%2023L0%2013v20zM36%2023l10-10v20z%27%20fill%3D%27%237ff0e6%27/%3E%3Ccircle%20cx%3D%2723%27%20cy%3D%2722%27%20r%3D%2715%27%20fill%3D%27%23ff9ed2%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272%27/%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Ccircle%20cx%3D%2728%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Cpath%20d%3D%27M19%2025q4%205%208%200%27%20fill%3D%27none%27%20stroke%3D%27%232a0a2e%27%20stroke-width%3D%272%27/%3E%3C/svg%3E")}
+.arcade body.menu a.card:nth-of-type(3n+2)::before{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2046%2046%27%20width%3D%2746%27%20height%3D%2746%27%3E%3Cpath%20d%3D%27M10%2023L0%2013v20zM36%2023l10-10v20z%27%20fill%3D%27%237ff0e6%27/%3E%3Ccircle%20cx%3D%2723%27%20cy%3D%2722%27%20r%3D%2715%27%20fill%3D%27%23fff1a8%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272%27/%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Ccircle%20cx%3D%2728%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Cpath%20d%3D%27M19%2025q4%205%208%200%27%20fill%3D%27none%27%20stroke%3D%27%232a0a2e%27%20stroke-width%3D%272%27/%3E%3C/svg%3E")}
+.arcade body.menu a.card:nth-of-type(3n)::before{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2046%2046%27%20width%3D%2746%27%20height%3D%2746%27%3E%3Cpath%20d%3D%27M10%2023L0%2013v20zM36%2023l10-10v20z%27%20fill%3D%27%237ff0e6%27/%3E%3Ccircle%20cx%3D%2723%27%20cy%3D%2722%27%20r%3D%2715%27%20fill%3D%27%23c9a7ff%27%20stroke%3D%27%23fff%27%20stroke-width%3D%272%27/%3E%3Ccircle%20cx%3D%2718%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Ccircle%20cx%3D%2728%27%20cy%3D%2718%27%20r%3D%272.5%27%20fill%3D%27%232a0a2e%27/%3E%3Cpath%20d%3D%27M19%2025q4%205%208%200%27%20fill%3D%27none%27%20stroke%3D%27%232a0a2e%27%20stroke-width%3D%272%27/%3E%3C/svg%3E")}
+
+.arcade body.menu .plain{display:none}
+.arcade body.menu .adventure{font:clamp(1.8rem,8vw,2.8rem)/1.3 Modak,Fredoka,cursive;text-align:center;color:#ff8cc6;text-shadow:3px 3px #fff,5px 5px #5fd9cc}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Command-Line Utility | Melissa</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="skin.js"></script>
+</head>
+<body class="sunset">
+<label class="switch"><span class="l">Strictly business</span> <input type="checkbox" id="skin" role="switch"><span></span> <span class="r">90s arcade</span></label>
+<p><a href="index.html">Back to home</a></p>
+<h1>Command-Line Utility</h1>
+<p class="note">Practice example drafted with AI. I will note here what I ran, tested and changed.</p>
+<h2>Count the non-empty lines in a file (C#)</h2>
+<pre><code>using System;
+using System.IO;
+using System.Linq;
+
+if (args.Length != 1 || !File.Exists(args[0]))
+{
+    Console.Error.WriteLine("Usage: count FILE");
+    return 1;
+}
+int total = File.ReadLines(args[0]).Count(line =&gt; !string.IsNullOrWhiteSpace(line));
+Console.WriteLine(total);
+return 0;</code></pre>
+</body>
+</html>
